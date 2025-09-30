@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+    background-color: black;
+}
+
+#container {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    width: 600px;
+    flex-direction: column;
+    height: 100vh;
+    border-radius: 20px;
+    border: 2px solid goldenrod;
+}
+
+h1 {
+    margin-top: 2rem;
+    color: goldenrod;
+}
+
+#inputsection {
+    display: flex;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+#listsection {
+    display: flex;
+    flex-direction: row;
+}
+
+#inputtask {
+    padding: 0.5rem;
+    border-bottom: 3px solid goldenrod;
+    border-top: 3px solid goldenrod;
+    border-left: 3px solid goldenrod;
+    border-right: none;
+    background-color: rgb(0, 0, 0);
+    color: blueviolet;
+    font-size: 1.5rem;
+    border-top-left-radius: 13px;
+    border-bottom-left-radius: 13px;
+}
+
+#inputtask:focus {
+    outline: none;
+    border-color: goldenrod;
+    box-shadow: none;
+}
+
+#addbtn {
+    background-color: black;
+    color: goldenrod;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    border-bottom: 3px solid goldenrod;
+    border-top: 3px solid goldenrod;
+    border-right: 3px solid goldenrod;
+    border-left: none;
+    border-top-right-radius: 13px;
+    border-bottom-right-radius: 13px;
+    cursor: pointer;
+}
+
+#addbtn:hover {
+    color: wheat;
+    background-color: #000000;
+}
+
+
+li {
+    display: flex;
+    justify-content: space-between;
+    background-color:transparent;
+    color: goldenrod;
+    margin: 0.5rem;
+    width: 320px;
+    height: 20px;
+    padding: 1rem;
+    border-radius: 13px;
+    border: 2px solid blueviolet;
+    font-size: 1.3rem;
+}
+
+#listsection li button {
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    padding: 3px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* hover effect */
+#listsection li button:hover {
+    background-color: goldenrod;
+}
